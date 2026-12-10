@@ -2,23 +2,40 @@
 C언어 강의 과제 제출 저장소
 
 1번 과제 HelloWorld - main.c
+
 2번 정수의 나눗셈 - 정수의 나눗셈.c
+
 3번 과제 시,분,초 - sibuncho.c
+
 4번 합격 여부 판단 - pass_nonpass.c
+
 5번 EXEC 권한 추가 - exec.c
+
 6번 윤년 판별 프로그램 작성 - 윤년 계산기.c
+
 7번 금액을 화폐 단위로 분해 - money.c
+
 8번 성적 가중 평균 - weighted_score.c
+
 9번 BMI 계산 - bmi.c
+
 10번 1월~12월 중 하나를 입력받아 일 수를 출력 -  월별일수.c
+
 11번 if-else문을 Switch-case로 변환 : 학년 출력하는 코드 - if-else.c, switch.c
+
 12번 10번 문제에서 윤년까지 포함 - 월별일수 윤년버전.c
+
 13번 제어문 종합 실습 5가지 - 제어문 종합 실습.c
+
 14번 학생 점수 관리 버블 정렬을 이용 - 10주차 과제 ㄹㅇ 찐찐찐끝.c
+
 15번 포인터를 이용한 선택정렬 함수로 만들기 - 13-7.c
+
 16번 arrayutil.h, arrayutil.c 파일 업로드 - arrayUtil.c,  arrayUtil.h
+
 17번 main 함수 작동될 수 있도록 만들것(generateRandom, printArray, countEvent, countOdd, findMax, findMin, printMultiplesOf10, getAverage) - 14주차대체과제.c
 
+코드들 사용법
 
 1번 HelloWorld: main.c 실행 후 화면에 출력되는 Hello World 문장을 확인하세요.
 
