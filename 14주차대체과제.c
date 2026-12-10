@@ -19,7 +19,7 @@ void printArray(int* array, int size) {
 }
 
 // 짝수, 홀수 개수 세기
-int countEven(int* array, int size) {
+int countEvent(int* array, int size) {
     int count = 0;
     for (int i = 0; i < size; i++) {
         if (*(array + i) % 2 == 0) {
