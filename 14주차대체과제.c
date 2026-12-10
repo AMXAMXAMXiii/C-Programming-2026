@@ -93,7 +93,7 @@ int main() {
     printArray(data, SIZE);
 
     // 분석 기능 호출
-    printf("짝수 개수: %d\n", countEven(data, SIZE));
+    printf("짝수 개수: %d\n", countEvent(data, SIZE));
     printf("홀수 개수: %d\n", countOdd(data, SIZE));
     printf("최댓값: %d\n", findMax(data, SIZE));
     printf("최솟값: %d\n", findMin(data, SIZE));
