@@ -2,7 +2,7 @@
 C언어 강의 과제 제출 저장소
 
 1번 과제 HelloWorld - main.c
-2번 
+2번 정수의 나눗셈 - 정수의 나눗셈.c
 3번 과제 시,분,초 - sibuncho.c
 4번 합격 여부 판단 - pass_nonpass.c
 5번 EXEC 권한 추가 - exec.c
